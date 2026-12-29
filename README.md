@@ -1,11 +1,6 @@
 
-# Project Title
+# End-to-End Logistics_Data_Pipeline_Azure
 
-A brief description of what this project does and who it's for
-
-import pypandoc
-
-readme = r"""# End-to-End Transportation Data Engineering Project
 
 An Azure-based data engineering project that ingests transportation data from Azure SQL Database, processes it using Azure Data Factory and Azure Databricks, organizes it using the Medallion Architecture, and prepares business-ready datasets for analytics.
 
